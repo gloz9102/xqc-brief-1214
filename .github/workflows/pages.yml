@@ -1,0 +1,29 @@
+name: Publish and expire
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '6,36 5,6,12 17 12 *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: pages
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir public
+          if [ "$(date +%s)" -lt "$(date -d '2026-12-17 05:06 UTC' +%s)" ]; then
+            cp site/index.html public/
+          else
+            echo '<meta charset="utf-8"><title>404</title>404 · 게시 기간이 종료됐음' > public/404.html
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
