@@ -4,6 +4,17 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;width:min(92%,1020px);background:#faf9f6;color:#191822;font:16px/1.65 Arial,"Malgun Gothic",sans-serif;word-break:keep-all}header,footer,section,article{display:flex;align-items:center;justify-content:space-between}header{padding:24px 0;font-size:21px;font-weight:900;letter-spacing:-1px}i{color:#7044ed;font-style:normal}small,time,footer{font: bold 12px/1.6 monospace;letter-spacing:1px}section{background:#e8e2ff;border-radius:26px;padding:5%;overflow:hidden}section div{width:58%;z-index:1}h1{font-size:clamp(32px,4.3vw,54px);letter-spacing:-.066em;line-height:1.17;margin:18px 0}p{margin:6px 0;color:#534f64;letter-spacing:-.035em}svg{width:46%;margin:-3% -4% -3% 0}a{color:inherit;text-decoration:none}section a{display:inline-block;padding:11px 20px;margin-top:20px;background:#211d32;color:white;border-radius:30px;font-size:14px;font-weight:bold}a:hover{background:#6737de;color:white}main{max-width:800px;margin:48px auto}h2{font-size:25px;letter-spacing:-1px;margin:0 0 18px}article{border-top:1px solid #dcdbe2;padding:22px 0;align-items:baseline;gap:20px}time{color:#7044ed;width:104px;flex:none}article div{flex:1}b{font-size:19px;letter-spacing:-.05em}aside{background:#eeedf1;padding:18px 22px;border-radius:14px;font-size:14px;margin:8px 0 40px}main a{display:flex;justify-content:space-between;gap:10px;padding:16px 4px;border-top:1px solid #dcdbe2}footer{padding:20px 0;border-top:1px solid #ccc;color:#646075;font-size:11px}
 @media(max-width:720px){section,article{display:block}section{padding:26px 22px 0}section div{width:auto}svg{display:block;width:82%;max-width:300px;margin:-8px auto 0}h1{font-size:clamp(28px,8.7vw,44px)}main{margin:32px 8px}p{font-size:15px}time{display:block;width:auto;margin-bottom:6px}header{font-size:18px}small{font-size:11px}article{padding:16px 0}}
+nav,.clips{display:flex;gap:12px}nav{justify-content:center;padding:18px 0;border-bottom:1px solid #dedde5;gap:6%;font-size:14px;font-weight:bold}
+h2{margin-top:42px;scroll-margin-top:18px}main>p{line-height:1.85;margin-bottom:16px}
+.clips a{display:block;flex:1;border:0;padding:0;background:#211d32;color:white;border-radius:14px;overflow:hidden;font-weight:bold;line-height:1.45}
+.clips img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#493886}
+.clips span{display:block;padding:14px}.clips small{display:block;color:#c3ff77;margin-bottom:5px}
+.clips a:hover{background:#5637b9}
+article a{border:0;display:inline-block;padding:3px 0;color:#5c35bb;font-size:14px;font-weight:bold}
+.stats{background:#211d32;color:white;display:grid;grid-template-columns:1fr 1fr;border-radius:18px;padding:24px 0;margin:26px 0;font-size:14px;text-align:center}
+.stats strong{display:block;font-size:32px;color:#c3ff77}.stats div+div{border-left:1px solid #58566a}
+details{border-top:1px solid #dedde5;padding:16px 0}summary{cursor:pointer;font-weight:bold}details p{margin-top:12px}
+@media(max-width:720px){.clips{display:grid;gap:10px}.clips a{display:flex;align-items:center;font-size:14px}.clips img{width:39%;align-self:stretch;min-height:90px}.clips span{padding:10px}.stats{font-size:12px}.stats strong{font-size:25px}nav{gap:5%;font-size:13px}main{margin-top:0}}
 </style>
 <body><template>
 <header><span><i>❚❚❚</i> Stream Brief</span><small>2026.12.14</small></header>
@@ -13,16 +24,31 @@
 <a href="https://www.youtube.com/watch?v=6PB11HC_pzA">▶ &nbsp; 팀장 교체 장면 보기</a></div>
 <svg viewBox="0 0 400 330" role="img" aria-label="보라색 빌딩과 도로가 있는 블록 도시 일러스트"><g id="town"></g>
 <g transform="translate(221 12) rotate(6)"><rect width="130" height="60" rx="15" fill="#211d32"/><path d="M22 55v21l24-21" fill="#211d32"/><text x="65" y="40" text-anchor="middle" font-family="monospace" font-size="29" font-weight="bold" fill="#c3ff77">&lt;/&gt; AI</text></g></svg></section>
-<main><h2>방송 타임라인</h2>
-<article><time>12.08 — 09</time><div><b>도시 스케치로 시작한 게임 개발</b><p>xQc는 도로와 건물을 어디에 둘지 직접 그렸다. 이 구상을 로블록스에서 구현하는 일은 Claude에게 맡겼다.</p></div></article>
-<article><time>12.10 — 11</time><div><b>“직원들이 쉬러 갔다”</b><p>여러 AI 에이전트가 게임을 테스트하는 모습을 보고, 직원들이 일하다 말고 게임을 즐긴다고 농담했다. AI를 직원처럼 대하는 장면이 짧은 영상으로 퍼졌다.</p></div></article>
-<article><time>12.12</time><div><b>Claude에서 ChatGPT로 팀장 교체</b><p>Claude에게 후임을 위한 작업 기록을 남기게 했다. 화면에 진행 중인 작업이 37개나 떴는데, 새 팀장에게 먼저 요청한 일 중 하나는 알림음 줄이기였다.</p></div></article>
-<article><time>12.13</time><div><b>X 게시물 하나가 약 980만 조회</b><p>스트림 센트릭 보도에 따르면 xQc의 지시 방식을 조명한 게시물이 이만큼 퍼졌다. OpenAI의 티보 소티오도 xQc에게 대화를 제안했다.</p></div></article>
-<aside>조회 수는 12월 13일 보도 시점의 X 게시물 기준이다. 게임 출시 여부는 확인되지 않았다.</aside>
-<h2>영상과 출처</h2>
-<a href="https://www.youtube.com/watch?v=MAjejS3xpPk">Claude와 ChatGPT가 함께 작업하는 장면 <i>↗</i></a>
-<a href="https://www.youtube.com/watch?v=6PB11HC_pzA">ChatGPT에 개발을 맡기는 장면 <i>↗</i></a>
-<a href="https://streamcentric.co/news/how-xqc-went-viral-bossing-around-ai-agents-while-building-a-roblox-game">Stream Centric · 방송 기록과 반응 <i>↗</i></a></main>
+<nav><a href="#intro">배경</a><a href="#watch">영상 3편</a><a href="#story">타임라인</a><a href="#questions">궁금한 점</a></nav>
+<main>
+<h2 id="intro">게임을 하던 사람이 감독이 됐다</h2>
+<p>펠릭스 렝겔(xQc)은 캐나다 출신의 전직 오버워치 프로게이머다. 트위치와 킥에서 게임을 하고 영상을 보며 시청자와 이야기하는 그가 이번엔 직접 게임을 만들기로 했다.</p>
+<p>그가 고른 도구는 게임 제작 프로그램인 <strong>로블록스 스튜디오</strong>였다. 원하는 모습을 그리거나 말로 설명하면 AI가 코드를 쓴다. xQc는 그 결과물을 직접 플레이하고 다시 수정을 요청한다. 이 과정을 흔히 ‘바이브 코딩’이라고 부른다.</p>
+<div class="stats"><div><strong>37개</strong>한 화면에 뜬 진행 중 작업</div><div><strong>약 980만 회</strong>X 게시물 한 건의 조회 수</div></div>
+<h2 id="watch">영상으로 보는 세 장면</h2>
+<div class="clips">
+<a href="https://www.youtube.com/watch?v=uaCyO5FRyyo"><img src="https://i.ytimg.com/vi/uaCyO5FRyyo/hqdefault.jpg" alt=""><span><small>▶ 01 · YOUTUBE</small>스케치가 도시로 바뀌는 과정</span></a>
+<a href="https://www.youtube.com/watch?v=MAjejS3xpPk"><img src="https://i.ytimg.com/vi/MAjejS3xpPk/hqdefault.jpg" alt=""><span><small>▶ 02 · YOUTUBE</small>두 AI에게 함께 일을 맡기다</span></a>
+<a href="https://www.youtube.com/watch?v=6PB11HC_pzA"><img src="https://i.ytimg.com/vi/6PB11HC_pzA/hqdefault.jpg" alt=""><span><small>▶ 03 · YOUTUBE</small>Claude가 후임에게 남긴 인수인계</span></a>
+</div>
+<h2 id="story">다섯 날의 방송 기록</h2>
+<article><time>12.08</time><div><b>도로를 그렸더니 도시가 생겼다</b><p>아이템을 챙겨 탈출하는 게임을 구상한 xQc는 섬과 도로를 그렸다. 파란 바다 위로 빨간 다리가 놓이고, 공항 활주로와 고층 건물까지 들어섰다. 막상 걸어서 도시를 가로질러 보니 한 판에 쓰기엔 맵이 너무 컸다.</p><a href="https://www.twitch.tv/videos/2953199074?t=06h08m07s">트위치에서 도시 전경 보기 ↗</a></div></article>
+<article><time>12.09</time><div><b>이번에는 식물로 집을 지킨다</b><p>다음 날엔 식물을 모아 집을 방어하는 실험작 ‘GardenTest’를 켰다. 캐릭터가 식물을 들고 빵집에 다가가자 먼저 식물을 내려놔야 공격할 수 있다는 안내가 떴다.</p><a href="https://www.twitch.tv/videos/2954257006?t=06h55m30s">트위치에서 플레이 장면 보기 ↗</a></div></article>
+<article><time>12.10 — 11</time><div><b>“직원들이 쉬러 갔다”</b><p>자동차와 배경, 게임 규칙을 여러 Claude 세션에 나눠 맡겼다. 한 세션이 낮과 밤이 바뀌는 기능을 테스트한다고 보고하자 xQc는 직원들이 일하다 게임을 하러 갔다며 농담했다.</p></div></article><article><time>12.12</time><div><b>Claude에서 ChatGPT로 팀장 교체</b><p>Claude에게 후임을 위한 작업 기록을 남기게 했다. 화면에 진행 중인 작업이 37개나 떴는데, 새 팀장에게 먼저 요청한 일 중 하나는 알림음 줄이기였다.</p></div></article>
+<article><time>12.13</time><div><b>X 게시물 하나가 약 980만 조회</b><p>스트림 센트릭 보도에 따르면 xQc의 지시 방식을 조명한 게시물이 약 980만 조회를 기록했다. OpenAI의 티보 소티오도 xQc에게 대화를 제안했다.</p></div></article>
+<h2>왜 이 장면이 통했을까?</h2>
+<p>AI가 게임을 만드는 동안 시청자가 지켜본 건 익숙한 직장 풍경이었다. 일감을 나눠 주던 상사가 진척을 물어보고, 테스트 중인 직원을 오해하고, 결국 팀장을 바꾼다. 새 팀장은 알림음으로 상사의 말을 계속 끊는다. 코드를 한 줄도 읽지 않아도 웃을 수 있는 상황이다.</p>
+<h2 id="questions">보고 나면 궁금한 점</h2>
+<details><summary>‘스웜’이라고 외치면 무슨 일이 벌어질까?</summary><p>여러 AI 에이전트에게 일을 나눠 동시에 진행하라는 뜻으로 썼다. 에이전트는 지시에 따라 코드를 고치거나 결과를 확인하는 프로그램이다. 화면에 뜬 37은 진행 중인 작업 수다. AI가 37개였다는 뜻은 아니다.</p></details>
+<details><summary>Claude를 정말 해고한 걸까?</summary><p>방송에서 작업을 총괄하는 역할을 ChatGPT로 옮긴 일을 회사 인사에 빗댄 표현이다. 이 장면만으로 두 모델의 성능 우열을 판단하기는 어렵다.</p></details>
+<details><summary>지금 직접 플레이할 수 있을까?</summary><p>방송에는 여러 실험작이 등장했다. 12월 14일 기준으로 확인한 자료에는 누구나 접속할 수 있는 정식 출시 링크가 없다.</p></details>
+<h2>자료 출처</h2>
+<aside>조회 수는 12월 13일 보도 당시 수치이며 방송 동시 시청자 수와는 다르다.</aside><a href="https://streamcentric.co/news/how-xqc-went-viral-bossing-around-ai-agents-while-building-a-roblox-game">Stream Centric · 방송 기록과 반응 <i>↗</i></a></main>
 <footer>STREAM BRIEF <span>12.17 14:06 KST 공개 종료</span></footer>
 </template>
 <script>
